@@ -1,1 +1,46 @@
-Coming Soon
+## September 2018
+**27/9/18 - introduction meeting.**
+
+**Attendees: Yait Farbi, Dan Nirel and Ran Sharon.**
+
+introduction meeting with the client, Yair.
+Yair present the current timetable building system that the school are using and the many problems that occur while working with it, afterward he present the expectations and demands from the new system I supposed to build.
+
+## October 2018
+**1-29/10/18**
+
+During this time, I checked and research some of the products on the market today, how to solve the automation problem and witch algorithms solve this problem.
+During this time, I also learned more about JavaScript library, React.js.
+
+
+**6/10/18**
+
+Yair send me the Constraints list of the school, I've looked through the list to understand the constraints that the system should answer for. 
+
+**29/10/18 – meeting.**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to dan the findings of the market survey I made, and the most common algorithm for timetable generating, the genetic algorithm.
+I also present to him a free and open source software for automatic timetable generating called FET that may help me in my project. FET have a lot of custom-made versions that many developers around the word build based on FET automatic timetable generating algorithm. 
+
+## November 2018
+**8/11/18 – meeting**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to dan an initial offer document that only includes the first parts of the document (abstract, introduction, the problem and the solution (.
+We looked through the document together and dan give me feedback and Points for improvement for the document.
+
+**27/11/18 - meeting with the the final projects manger Dr. Assaf Spanier.**
+
+First Meeting with all the students that work on a final project this year and the final projects manger.
+Dr. Spanier presents us the target dates for this semester and give us points that the offer document should focused on.
+
+**9/11/18 – 17/12/18**
+
+continue working on the market survey and improving of the initial offer document.
+## December 2018
+**18/12/18**
+
+I send to dan the final offer document, dan gave me a feedback and Points for improvement before the Final submissions of the document at 23/12/18.
