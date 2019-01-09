@@ -44,3 +44,12 @@ continue working on the market survey and improving of the initial offer documen
 **18/12/18**
 
 I send to dan the final offer document, dan gave me a feedback and Points for improvement before the Final submissions of the document at 23/12/18.
+
+**23/12/18**
+The final offer document was approved and submitted 
+
+## January 2019 - meeting
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to dan an initial UI mockup for the project. We pass through the mockup pages together and discussed on changes that need to be made for the project specific requirements. we decide that a meeting with yair (the client) is needed for his opinion on the UI mockup after the changes we discuss about are done. a meeting with yair was set for next week.
