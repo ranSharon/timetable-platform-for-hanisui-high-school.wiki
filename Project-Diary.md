@@ -46,6 +46,7 @@ continue working on the market survey and improving of the initial offer documen
 I send to dan the final offer document, dan gave me a feedback and Points for improvement before the Final submissions of the document at 23/12/18.
 
 **23/12/18**
+
 The final offer document was approved and submitted 
 
 ## January 2019
