@@ -9,13 +9,13 @@ Yair present the current timetable building system that the school are using and
 ## October 2018
 **1-29/10/18**
 
-During this time, I checked and research some of the products on the market today, how to solve the automation problem and witch algorithms solve this problem.
+During this time, I checked and research some of the products on the market today, how to solve the automation problem and which algorithms solve this problem.
 During this time, I also learned more about JavaScript library, React.js.
 
 
 **6/10/18**
 
-Yair send me the Constraints list of the school, I've looked through the list to understand the constraints that the system should answer for. 
+Yair send me the constraints list of the school, I've looked through the list to understand the constraints that the system should answer for. 
 
 **29/10/18 – meeting.**
 
@@ -30,7 +30,7 @@ I also present to him a free and open source software for automatic timetable ge
 **Attendees: Dan Nirel and Ran Sharon.**
 
 I present to dan an initial offer document that only includes the first parts of the document (abstract, introduction, the problem and the solution (.
-We looked through the document together and dan give me feedback and Points for improvement for the document.
+We looked through the document together and dan give me feedback and points for improvement for the document.
 
 **27/11/18 - meeting with the the final projects manger Dr. Assaf Spanier.**
 
@@ -53,4 +53,4 @@ The final offer document was approved and submitted.
 **7/1/19 - meeting**
 **Attendees: Dan Nirel and Ran Sharon.**
 
-I present to dan an initial UI mockup for the project, we pass through the mockup pages together and discussed on changes that need to be made for the project specific requirements. We decide that a meeting with yair (the client) is needed for his opinion on the UI mockup after the changes we discuss about are done, a meeting with yair was set for next week.
+I present to dan an initial UI mockup for the project, we pass through the mockup pages together and discussed on changes that need to be made for the project specific requirements. We decide that a meeting with yair (the client) is needed for his opinion on the UI mockup after the changes we discuss about are done. A meeting with yair was set for next week.
