@@ -51,11 +51,13 @@ The final offer document was approved and submitted.
 
 ## January 2019
 **7/1/19 - meeting**
+
 **Attendees: Dan Nirel and Ran Sharon.**
 
 I present to dan an initial UI mockup for the project, we pass through the mockup pages together and discussed on changes that need to be made for the project specific requirements. We decide that a meeting with yair (the client) is needed for his opinion on the UI mockup after the changes we discuss about are done. A meeting with yair was set for next week.
 
 **17/1/19 - meeting**
+
 **Attendees: Yait Farbi, Dan Nirel and Ran Sharon.**
 
 Meeting for presnting an initial UI mockup to the client. 
