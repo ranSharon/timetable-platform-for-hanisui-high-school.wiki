@@ -63,3 +63,16 @@ I present to dan an initial UI mockup for the project, we pass through the mocku
 Meeting for presnting an initial UI mockup to the client. 
 I present to Yair an initial UI mockup for the project that match the project requirements, Yair give his feedback for the mockup and add details and feature he thinks that need to be added or changed for the project UI.
  
+
+**29/1/19 - meeting**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to Dan the project progress state and afterward Dan go through whit me on the requirements and main points for the project alpha report. 
+
+## February 2019
+**12/1/19 - meeting**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to Dan the project current state in terms of the alpha version requirements, afterward Dan gave me more specific main points for the testing document and the short project video that are an essential parts of the project alpha report.
