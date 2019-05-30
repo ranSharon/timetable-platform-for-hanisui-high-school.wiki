@@ -71,7 +71,7 @@ I present to Yair an initial UI mockup for the project that match the project re
 I present to Dan the project progress state and afterward Dan go through whit me on the requirements and main points for the project alpha report. 
 
 ## February 2019
-**12/1/19 - meeting**
+**12/2/19 - meeting**
 
 **Attendees: Dan Nirel and Ran Sharon.**
 
