@@ -68,7 +68,7 @@ I present to Yair an initial UI mockup for the project that match the project re
 
 **Attendees: Dan Nirel and Ran Sharon.**
 
-I present to Dan the project progress state and afterward Dan go through whit me on the requirements and main points for the project alpha report. 
+I present to Dan the project progress state and afterward Dan go through white me on the requirements and main points for the project alpha report. 
 
 ## February 2019
 **12/2/19 - meeting**
@@ -76,3 +76,77 @@ I present to Dan the project progress state and afterward Dan go through whit me
 **Attendees: Dan Nirel and Ran Sharon.**
 
 I present to Dan the project current state in terms of the alpha version requirements, afterward Dan gave me more specific main points for the testing document and the short project video that are an essential parts of the project alpha report.
+
+**22/2/19**
+
+Alpha report was approved and submitted.
+
+## March 2019
+**4/3/19 - meeting**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to Dan the project current state.  
+Project progress: no progress were made in terms of software, I was still learning how to build fullstack web apps with NodeJS, React, Express and MongoDB (also known as MERN stack).
+
+
+**19/3/19 - meeting**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to Dan the project current state.  
+Project progress: Initial UI of the main app's pages and the ability to route between them.
+
+## April 2019
+
+**2/4/19 - meeting**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to Dan the project current state.  
+Project progress: no progress were made in any term.
+
+
+**18/4/19 - meeting**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to Dan the project current state.  
+Project progress: Start working on adding school data to the app (client side) - table structure and grades pages' UI and logic in development. Start working on server side.
+
+**25/4/19 - meeting**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to Dan the project current state.  
+Project progress: no progress were made in any term.
+
+## May 2019
+
+**7/5/19 - meeting**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to Dan the project current state.  
+Project progress: Client side - still working on the school data part,  class rooms, subjects and teachers pages' UI and logic in development. Server side - connecting to database and the ability to add and get data to and from the database.
+
+**20/5/19 - meeting**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to Dan the project current state.  
+Project progress: Client side - School data part of the app was completed, start working on adding school lessons to the app based on the first app part (school data part), constraints (school lessons) page UI and logic in development. Server side - fully working only need to add Ajax requests to database to new app pages.
+
+**22/5/19**
+
+I send to Dan the beta report for his check before submit the report in the end of the month.
+
+**22/5/19**
+
+Project progress: Client side - School lessons part of the app was completed, start working on building school timetable in the app based on school lessons part, building school timetable page UI and logic in development.
+
+**22/5/19**
+
+Beta report was approved and submitted.  
+Project progress: Client side - building school timetable part is nearly finished.
+
