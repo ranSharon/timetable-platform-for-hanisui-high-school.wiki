@@ -145,7 +145,7 @@ I send to Dan the beta report for his check before submit the report in the end 
 
 Project progress: Client side - School lessons part of the app was completed, start working on building school timetable in the app based on school lessons part, building school timetable page UI and logic in development.
 
-**22/5/19**
+**30/5/19**
 
 Beta report was approved and submitted.  
 Project progress: Client side - building school timetable part is nearly finished.
