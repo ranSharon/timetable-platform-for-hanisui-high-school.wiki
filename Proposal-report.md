@@ -1,0 +1,1 @@
+You can see the final report from the Proposal Iteration in this [HERE](https://github.com/ranSharon/timetable-platform-for-hanisui-high-school/blob/master/docs/%D7%9E%D7%A1%D7%9E%D7%9A%20%D7%94%D7%A6%D7%A2%D7%94.pdf)
