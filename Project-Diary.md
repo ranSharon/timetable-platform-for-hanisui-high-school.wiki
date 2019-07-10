@@ -150,3 +150,20 @@ Project progress: Client side - School lessons part of the app was completed, st
 Beta report was approved and submitted.  
 Project progress: Client side - building school timetable part is nearly finished.
 
+## June 2019
+
+**17/6/19 - meeting**
+
+**Attendees: Dan Nirel and Ran Sharon.**
+
+I present to Dan the project current state.  
+Project progress: Client side - Improving UI of all application pages and adding the option to sort all displayed data tables in them.
+Starting working on final report.
+
+**26/6/19**
+
+Project completed in terms of all pages' logic and UI. Start working on user guide page.
+
+**30/6/19**
+
+Final report and project video were approved and submitted.
