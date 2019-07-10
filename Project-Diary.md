@@ -158,6 +158,7 @@ Project progress: Client side - building school timetable part is nearly finishe
 
 I present to Dan the project current state.  
 Project progress: Client side - Improving UI of all application pages and adding the option to sort all displayed data tables in them.
+
 Starting working on final report.
 
 **26/6/19**
